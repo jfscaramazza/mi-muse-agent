@@ -1,5 +1,7 @@
 # Mi Muse Agent — Your Own AI Agent for Your Business
 
+> *Lee esta guía en español: [README.es.md](README.es.md).*
+>
 > **Build your own AI agent with Muse:** one brain that answers the phone,
 > replies to SMS, WhatsApp and email, and chats on your website — all from a
 > single knowledge base you edit in one place.
