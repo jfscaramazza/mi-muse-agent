@@ -13,7 +13,7 @@
 > `+1 (555) 010-0000`.
 >
 > **¿Quieres que alguien lo construya por ti?** Escríbenos en
-> [scaramazza.com](https://scaramazza.com).
+> [jfscaramazza.com](https://jfscaramazza.com).
 >
 > *Read this guide in English: [README.md](README.md).*
 
@@ -388,4 +388,4 @@ Este documento lo mantiene el agente Muse del dueño del negocio:
 propio dominio, BotWeaver para el chatbot web, Stripe para cobros.*
 
 *¿Quieres que esto se construya para tu negocio? Escríbenos en
-[scaramazza.com](https://scaramazza.com).*
+[jfscaramazza.com](https://jfscaramazza.com).*

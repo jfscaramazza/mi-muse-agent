@@ -15,7 +15,7 @@
 > `+1 (555) 010-0000`.
 >
 > **Want someone to build it for you?** Contact us at
-> [scaramazza.com](https://scaramazza.com).
+> [jfscaramazza.com](https://jfscaramazza.com).
 
 ---
 
@@ -363,4 +363,4 @@ Pipecat for calls, OpenSMS for SMS, Resend for email from your own domain,
 BotWeaver for the web chatbot, Stripe for payments.*
 
 *Want this built for your business? Contact us at
-[scaramazza.com](https://scaramazza.com).*
+[jfscaramazza.com](https://jfscaramazza.com).*
