@@ -16,6 +16,10 @@
 >
 > **Want someone to build it for you?** Contact us at
 > [jfscaramazza.com](https://jfscaramazza.com).
+>
+> **New here?** Start at the
+> [Mi Muse Agent landing page](https://muse.ai/s/mi-muse-agent-landing-xnxg7kxavxtxip3xj/YUdUN4zWgeLdUerErFidaP-6RGnZ4Yc5qyePkEyQjrI)
+> — it links to every channel and tool, and to the questionnaire below.
 
 ---
 

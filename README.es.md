@@ -15,6 +15,10 @@
 > **¿Quieres que alguien lo construya por ti?** Escríbenos en
 > [jfscaramazza.com](https://jfscaramazza.com).
 >
+> **¿Eres nuevo?** Empieza en la
+> [landing de Mi Muse Agent](https://muse.ai/s/mi-muse-agent-landing-xnxg7kxavxtxip3xj/YUdUN4zWgeLdUerErFidaP-6RGnZ4Yc5qyePkEyQjrI)
+> — enlaza todos los canales y herramientas, y el cuestionario de abajo.
+>
 > *Read this guide in English: [README.md](README.md).*
 
 ---
