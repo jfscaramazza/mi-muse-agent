@@ -79,6 +79,19 @@ Reglas que valen en todas partes:
 
 ---
 
+## Paso 0 — Cuéntanos de tu negocio (cuestionario)
+
+Antes de instalar nada, responde el
+[cuestionario (CUESTIONARIO.md)](CUESTIONARIO.md): 13 secciones cortas,
+casi todo de selección simple — qué vendes, tus precios, tu área, tus
+horarios, qué canales quieres que atienda el agente y cómo debe hablar con
+tus clientes. Puedes responderlo por escrito o **por voz, en conversación
+con tu agente Muse**: solo dile que quieres responder el cuestionario de tu
+negocio por voz y te hará las preguntas una a una.
+
+Tu agente arma tu **base de conocimiento única** con tus respuestas y la
+sincroniza en todos los canales.
+
 ## Paso 1 — Consigue un número de teléfono del negocio (Telnyx)
 
 1. Crea una cuenta de Telnyx y agrega saldo en el portal Mission Control

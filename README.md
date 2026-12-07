@@ -73,6 +73,19 @@ Rules that hold everywhere:
 
 ---
 
+## Step 0 — Tell us about your business (questionnaire)
+
+Before installing anything, answer the
+[questionnaire (CUESTIONARIO.md)](CUESTIONARIO.md): 13 short sections,
+mostly multiple choice — what you sell, your prices, your area, your hours,
+which channels you want the agent to handle, and how it should talk to your
+customers. You can answer it in writing or **by voice, in a conversation
+with your Muse agent**: just say you want to answer the business
+questionnaire by voice and it will ask you one question at a time.
+
+Your agent builds your **single knowledge base** from your answers and
+syncs it to every channel.
+
 ## Step 1 — Get a business phone number (Telnyx)
 
 1. Create a Telnyx account and add balance in the Mission Control portal
